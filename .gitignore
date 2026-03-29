@@ -1,0 +1,8 @@
+target/
+*.class
+*.jar
+.mvn/timing.properties
+db_volumes/
+*.iml
+.idea/
+.DS_Store
